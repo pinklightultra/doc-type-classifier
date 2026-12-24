@@ -50,7 +50,7 @@ Three regressions are locked:
 - Tags were matched as substrings. A tag `not-faq` classified the page as an FAQ.
 - Compiled patterns were cached in a dict keyed by `id()`. After garbage collection, one profile could receive another profile's patterns.
 
-[`.github/workflows/test.yml`](../.github/workflows/test.yml) runs `pytest` on every push and pull request to `main` or `master`, on Python 3.10, 3.11, and 3.12. The package allows 3.9 and up; the workflow does not install 3.9.
+[`.github/workflows/test.yml`](../.github/workflows/test.yml) runs `pytest` on every push and pull request to `main` or `master`, on Python 3.10, 3.11, and 3.12. The package requires Python 3.10 or newer.
 
 These tests are not the 84.2% measurement. A labeled corpus has to be yours. `doctype score --expect` is how you pin a number you computed yourself.
 

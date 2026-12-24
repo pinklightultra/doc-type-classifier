@@ -107,7 +107,7 @@ code, why = classify(fp)
 
 ## What the command line cannot reach
 
-`doctype classify` and `doctype fingerprint` pass a title, a slug, and — only with `--category-from-dir` — a category. They never pass tags.
+`doctype classify` and `doctype fingerprint` pass a title, a slug, and, only with `--category-from-dir`, a category. They never pass tags.
 
 A rule whose only gate is a tag cannot fire from the CLI. In the shipped profile that is the `imported` tag, one of the T12 rules. Where a tag is one of several alternatives, the other half still fires: FAQ from the title or an `faqs` heading, overview from the title, internal from the category, release note from the category.
 

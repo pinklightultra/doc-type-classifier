@@ -12,7 +12,7 @@ There is no model and no training step. There is no confidence score. A rule mat
 
 ## Quickstart
 
-Python 3.9 or newer. The only runtime dependency is BeautifulSoup, and it is used to count tags.
+Python 3.10 or newer. The only runtime dependency is BeautifulSoup, and it is used to count tags.
 
 ```bash
 git clone https://github.com/pinklightultra/doc-type-classifier
@@ -47,10 +47,10 @@ The five files in [`examples/docs/`](examples/docs) are synthetic fixtures writt
 
 ## Documentation
 
-- [Types](docs/types.md) — the thirteen codes, and the checks each type should attract or suppress.
-- [Rules](docs/rules.md) — the fingerprint, the order the rules run in, and the command line.
-- [Limitations](docs/limitations.md) — what a result does not mean. There is no confidence score.
-- [Design notes](docs/design.md) — why the rules exist, and what 84.2% measures.
+- [Types](docs/types.md): the thirteen codes, and the checks each type should attract or suppress.
+- [Rules](docs/rules.md): the fingerprint, the order the rules run in, and the command line.
+- [Limitations](docs/limitations.md): what a result does not mean. There is no confidence score.
+- [Design notes](docs/design.md): why the rules exist, and what 84.2% measures.
 
 ## License
 

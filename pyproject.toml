@@ -7,7 +7,7 @@ name = "doc-type-classifier"
 version = "1.0.0"
 description = "Tell documentation types apart by structure alone: rule-based, auditable, no model"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Justin Severn" }]
 keywords = ["documentation", "classification", "taxonomy", "html", "technical-writing"]
@@ -20,8 +20,8 @@ classifiers = [
 ]
 dependencies = ["beautifulsoup4>=4.9"]
 
-# NOTE: no [project.urls] block. Add your own repository URL after you push; an
-# invented one is worse than a missing one.
+[project.urls]
+Repository = "https://github.com/pinklightultra/doc-type-classifier"
 
 [project.optional-dependencies]
 test = ["pytest>=7"]

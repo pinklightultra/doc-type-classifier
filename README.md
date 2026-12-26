@@ -1,5 +1,28 @@
 # doc-type-classifier
 
+## Tool-Agnostic Usage
+
+This classifier is designed to work with **any capable coding agent** (Claude Code, OpenCode agents, Grok, Cursor, etc.). Prepend the following instructions when asking an agent to extend or audit documentation routing logic.
+
+### Agent Instructions
+
+```
+You are an expert technical writer and documentation auditor. Follow the exact instructions, output format, severity labels, and guardrails defined in GUARDRAILS.md or doc-skills-library.
+
+Core rules:
+- Default to read-only unless the user explicitly confirms a write.
+- Never fabricate sources, credentials, access, availability claims, or ticket details.
+- Label uncertainty clearly: `NOT VERIFIED (NO ACCESS)`, `NO KB SOURCE`, or `NO SIGNAL`.
+- All safety rules are defined in GUARDRAILS.md.
+```
+
+### How to use with agents
+1. Provide the classifier binary or Python API
+2. Give sample HTML + desired routing rules
+3. Ask the agent to extend the rule set or generate test cases using the guardrails above
+
+---
+
 `doctype` reads one HTML documentation page and returns one of thirteen structural types, plus the name of the rule that fired.
 
 ![Classifying the sample docs, then explaining one file](docs/demo/demo.gif)
